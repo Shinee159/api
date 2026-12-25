@@ -1,78 +1,602 @@
 [
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/mobile-legends.png",
+    "img": "https://icon.horse/icon/mladventure.net",
+    "jawaban": "Mobile Legends Adventure"
+  },
+  {
+    "img": "https://icon.horse/icon/mobilelegends.com",
     "jawaban": "Mobile Legends"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/solo-leveling.png",
+    "img": "https://icon.horse/icon/sololeveling.netmarble.com",
     "jawaban": "Solo Leveling"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/roblox.png",
+    "img": "https://icon.horse/icon/subwaysurfers.com",
+    "jawaban": "Subway Surfers"
+  },
+  {
+    "img": "https://icon.horse/icon/leagueoflegends.com",
+    "jawaban": "League of Legends"
+  },
+  {
+    "img": "https://icon.horse/icon/efootball.pro",
+    "jawaban": "eFootball"
+  },
+  {
+    "img": "https://icon.horse/icon/ff.garena.com",
+    "jawaban": "Free Fire"
+  },
+  {
+    "img": "https://icon.horse/icon/honkaiimpact3.hoyoverse.com",
+    "jawaban": "Honkai Impact"
+  },
+  {
+    "img": "https://icon.horse/icon/bluearchive.nexon.com",
+    "jawaban": "Blue Archive"
+  },
+  {
+    "img": "https://icon.horse/icon/blood-strike.com",
+    "jawaban": "Blood Strike"
+  },
+  {
+    "img": "https://icon.horse/icon/magicchessgogo.com",
+    "jawaban": "Magic Chess Go Go"
+  },
+  {
+    "img": "https://icon.horse/icon/wutheringwaves.kurogames.com",
+    "jawaban": "Wuthering Waves"
+  },
+  {
+    "img": "https://icon.horse/icon/8ballpool.com",
+    "jawaban": "8 Ball Pool"
+  },
+  {
+    "img": "https://icon.horse/icon/clashroyale.com",
+    "jawaban": "Clash Royale"
+  },
+  {
+    "img": "https://icon.horse/icon/letsplayuno.com",
+    "jawaban": "UNO"
+  },
+  {
+    "img": "https://icon.horse/icon/hsr.hoyoverse.com",
+    "jawaban": "Honkai Star Rail"
+  },
+  {
+    "img": "https://icon.horse/icon/honorofkings.com",
+    "jawaban": "Honor of Kings"
+  },
+  {
+    "img": "https://icon.horse/icon/genshin.hoyoverse.com",
+    "jawaban": "Genshin Impact"
+  },
+  {
+    "img": "https://icon.horse/icon/supersus.io",
+    "jawaban": "Super Sus"
+  },
+  {
+    "img": "https://icon.horse/icon/hungry-studio.com",
+    "jawaban": "Block Blast"
+  },
+  {
+    "img": "https://icon.horse/icon/innersloth.com",
+    "jawaban": "Among Us"
+  },
+  {
+    "img": "https://icon.horse/icon/pou.me",
+    "jawaban": "Pou"
+  },
+  {
+    "img": "https://icon.horse/icon/roblox.com",
     "jawaban": "Roblox"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/call-of-duty.png",
+    "img": "https://icon.horse/icon/pubgmobile.com",
+    "jawaban": "PUBG Mobile"
+  },
+  {
+    "img": "https://icon.horse/icon/pubg.com",
+    "jawaban": "PUBG"
+  },
+  {
+    "img": "https://icon.horse/icon/callofduty.com",
     "jawaban": "Call of Duty"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/counter-strike.png",
+    "img": "https://icon.horse/icon/playvalorant.com",
+    "jawaban": "Valorant"
+  },
+  {
+    "img": "https://icon.horse/icon/counter-strike.net",
     "jawaban": "Counter Strike"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/zenless-zone-zero.png",
+    "img": "https://icon.horse/icon/playapex.com",
+    "jawaban": "Apex Legends"
+  },
+  {
+    "img": "https://icon.horse/icon/fortnite.com",
+    "jawaban": "Fortnite"
+  },
+  {
+    "img": "https://icon.horse/icon/overwatch.blizzard.com",
+    "jawaban": "Overwatch"
+  },
+  {
+    "img": "https://icon.horse/icon/playdeltaforce.com",
+    "jawaban": "Delta Force"
+  },
+  {
+    "img": "https://icon.horse/icon/arenabreakout.com",
+    "jawaban": "Arena Breakout"
+  },
+  {
+    "img": "https://icon.horse/icon/farlight84.farlightgames.com",
+    "jawaban": "Farlight 84"
+  },
+  {
+    "img": "https://icon.horse/icon/pointblank.id",
+    "jawaban": "Point Blank"
+  },
+  {
+    "img": "https://icon.horse/icon/standoff2.com",
+    "jawaban": "Standoff 2"
+  },
+  {
+    "img": "https://icon.horse/icon/criticalopsgame.com",
+    "jawaban": "Critical Ops"
+  },
+  {
+    "img": "https://icon.horse/icon/escapefromtarkov.com",
+    "jawaban": "Escape from Tarkov"
+  },
+  {
+    "img": "https://icon.horse/icon/halowaypoint.com",
+    "jawaban": "Halo"
+  },
+  {
+    "img": "https://icon.horse/icon/warframe.com",
+    "jawaban": "Warframe"
+  },
+  {
+    "img": "https://icon.horse/icon/worldoftanks.com",
+    "jawaban": "World of Tanks"
+  },
+  {
+    "img": "https://icon.horse/icon/warthunder.com",
+    "jawaban": "War Thunder"
+  },
+  {
+    "img": "https://icon.horse/icon/dota2.com",
+    "jawaban": "Dota 2"
+  },
+  {
+    "img": "https://icon.horse/icon/unite.pokemon.com",
+    "jawaban": "Pokemon UNITE"
+  },
+  {
+    "img": "https://icon.horse/icon/aov.garena.co.id",
+    "jawaban": "Arena of Valor"
+  },
+  {
+    "img": "https://icon.horse/icon/clashofclans.com",
+    "jawaban": "Clash of Clans"
+  },
+  {
+    "img": "https://icon.horse/icon/brawlstars.com",
+    "jawaban": "Brawl Stars"
+  },
+  {
+    "img": "https://icon.horse/icon/hayday.com",
+    "jawaban": "Hay Day"
+  },
+  {
+    "img": "https://icon.horse/icon/boombeach.com",
+    "jawaban": "Boom Beach"
+  },
+  {
+    "img": "https://icon.horse/icon/squadbusters.supercell.com",
+    "jawaban": "Squad Busters"
+  },
+  {
+    "img": "https://icon.horse/icon/rok.lilith.com",
+    "jawaban": "Rise of Kingdoms"
+  },
+  {
+    "img": "https://icon.horse/icon/lordsmobile.igg.com",
+    "jawaban": "Lords Mobile"
+  },
+  {
+    "img": "https://icon.horse/icon/whiteoutsurvival.com",
+    "jawaban": "Whiteout Survival"
+  },
+  {
+    "img": "https://icon.horse/icon/evony.com",
+    "jawaban": "Evony"
+  },
+  {
+    "img": "https://icon.horse/icon/stateofsurvival.net",
+    "jawaban": "State of Survival"
+  },
+  {
+    "img": "https://icon.horse/icon/arknights.global",
+    "jawaban": "Arknights"
+  },
+  {
+    "img": "https://icon.horse/icon/ageofempires.com",
+    "jawaban": "Age of Empires"
+  },
+  {
+    "img": "https://icon.horse/icon/civilization.com",
+    "jawaban": "Civilization"
+  },
+  {
+    "img": "https://icon.horse/icon/teamfighttactics.leagueoflegends.com",
+    "jawaban": "Teamfight Tactics"
+  },
+  {
+    "img": "https://icon.horse/icon/hearthstone.blizzard.com",
+    "jawaban": "Hearthstone"
+  },
+  {
+    "img": "https://icon.horse/icon/marvelsnap.com",
+    "jawaban": "Marvel Snap"
+  },
+  {
+    "img": "https://icon.horse/icon/zenless.hoyoverse.com",
     "jawaban": "Zenless Zone Zero"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/nikke.png",
+    "img": "https://icon.horse/icon/nikke-en.com",
     "jawaban": "NIKKE"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/world-of-warcraft.png",
+    "img": "https://icon.horse/icon/toweroffantasy-global.com",
+    "jawaban": "Tower of Fantasy"
+  },
+  {
+    "img": "https://icon.horse/icon/pgr.kurogame.net",
+    "jawaban": "Punishing Gray Raven"
+  },
+  {
+    "img": "https://icon.horse/icon/re1999.bluepoch.com",
+    "jawaban": "Reverse 1999"
+  },
+  {
+    "img": "https://icon.horse/icon/afkjourney.farlightgames.com",
+    "jawaban": "AFK Journey"
+  },
+  {
+    "img": "https://icon.horse/icon/loveanddeepspace.infoldgames.com",
+    "jawaban": "Love and Deepspace"
+  },
+  {
+    "img": "https://icon.horse/icon/infinitynikki.infoldgames.com",
+    "jawaban": "Infinity Nikki"
+  },
+  {
+    "img": "https://icon.horse/icon/cookierun-kingdom.com",
+    "jawaban": "Cookie Run Kingdom"
+  },
+  {
+    "img": "https://icon.horse/icon/summonerswar.com",
+    "jawaban": "Summoners War"
+  },
+  {
+    "img": "https://icon.horse/icon/raidshadowlegends.com",
+    "jawaban": "Raid Shadow Legends"
+  },
+  {
+    "img": "https://icon.horse/icon/fate-go.us",
+    "jawaban": "Fate Grand Order"
+  },
+  {
+    "img": "https://icon.horse/icon/guardiantales.com",
+    "jawaban": "Guardian Tales"
+  },
+  {
+    "img": "https://icon.horse/icon/epic7.onstove.com",
+    "jawaban": "Epic Seven"
+  },
+  {
+    "img": "https://icon.horse/icon/granbluefantasy.jp",
+    "jawaban": "Granblue Fantasy"
+  },
+  {
+    "img": "https://icon.horse/icon/roglobal.com",
+    "jawaban": "Ragnarok Origin"
+  },
+  {
+    "img": "https://icon.horse/icon/toram.jp",
+    "jawaban": "Toram Online"
+  },
+  {
+    "img": "https://icon.horse/icon/albiononline.com",
+    "jawaban": "Albion Online"
+  },
+  {
+    "img": "https://icon.horse/icon/playblackdesert.com",
+    "jawaban": "Black Desert"
+  },
+  {
+    "img": "https://icon.horse/icon/worldofwarcraft.blizzard.com",
     "jawaban": "World of Warcraft"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/final-fantasy-xiv.png",
+    "img": "https://icon.horse/icon/finalfantasyxiv.com",
     "jawaban": "Final Fantasy XIV"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/minecraft.png",
+    "img": "https://icon.horse/icon/runescape.com",
+    "jawaban": "RuneScape"
+  },
+  {
+    "img": "https://icon.horse/icon/guildwars2.com",
+    "jawaban": "Guild Wars 2"
+  },
+  {
+    "img": "https://icon.horse/icon/growtopiagame.com",
+    "jawaban": "Growtopia"
+  },
+  {
+    "img": "https://icon.horse/icon/dragonraja.archosaur.com",
+    "jawaban": "Dragon Raja"
+  },
+  {
+    "img": "https://icon.horse/icon/minecraft.net",
     "jawaban": "Minecraft"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/terraria.png",
+    "img": "https://icon.horse/icon/terraria.org",
     "jawaban": "Terraria"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/cyberpunk-2077.png",
+    "img": "https://icon.horse/icon/stardewvalley.net",
+    "jawaban": "Stardew Valley"
+  },
+  {
+    "img": "https://icon.horse/icon/thesims.com",
+    "jawaban": "The Sims"
+  },
+  {
+    "img": "https://icon.horse/icon/cyberpunk.net",
     "jawaban": "Cyberpunk 2077"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/diablo.png",
+    "img": "https://icon.horse/icon/thewitcher.com",
+    "jawaban": "The Witcher"
+  },
+  {
+    "img": "https://icon.horse/icon/eldenring.bn-ent.net",
+    "jawaban": "Elden Ring"
+  },
+  {
+    "img": "https://icon.horse/icon/heishenhua.com",
+    "jawaban": "Black Myth Wukong"
+  },
+  {
+    "img": "https://icon.horse/icon/playark.com",
+    "jawaban": "ARK Survival Evolved"
+  },
+  {
+    "img": "https://icon.horse/icon/rust.facepunch.com",
+    "jawaban": "Rust"
+  },
+  {
+    "img": "https://icon.horse/icon/subnautica.com",
+    "jawaban": "Subnautica"
+  },
+  {
+    "img": "https://icon.horse/icon/nomanssky.com",
+    "jawaban": "No Mans Sky"
+  },
+  {
+    "img": "https://icon.horse/icon/deadbydaylight.com",
+    "jawaban": "Dead by Daylight"
+  },
+  {
+    "img": "https://icon.horse/icon/idv.163.com",
+    "jawaban": "Identity V"
+  },
+  {
+    "img": "https://icon.horse/icon/seaofthieves.com",
+    "jawaban": "Sea of Thieves"
+  },
+  {
+    "img": "https://icon.horse/icon/monsterhunter.com",
+    "jawaban": "Monster Hunter"
+  },
+  {
+    "img": "https://icon.horse/icon/residentevil.com",
+    "jawaban": "Resident Evil"
+  },
+  {
+    "img": "https://icon.horse/icon/diablo4.blizzard.com",
     "jawaban": "Diablo"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/fall-guys.png",
+    "img": "https://icon.horse/icon/pathofexile.com",
+    "jawaban": "Path of Exile"
+  },
+  {
+    "img": "https://icon.horse/icon/stumbleguys.com",
+    "jawaban": "Stumble Guys"
+  },
+  {
+    "img": "https://icon.horse/icon/fallguys.com",
     "jawaban": "Fall Guys"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/eggy-party.png",
+    "img": "https://icon.horse/icon/eggyparty.com",
     "jawaban": "Eggy Party"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/mortal-kombat.png",
+    "img": "https://icon.horse/icon/candycrushsaga.com",
+    "jawaban": "Candy Crush"
+  },
+  {
+    "img": "https://icon.horse/icon/monopolygo.com",
+    "jawaban": "Monopoly GO"
+  },
+  {
+    "img": "https://icon.horse/icon/ludoking.com",
+    "jawaban": "Ludo King"
+  },
+  {
+    "img": "https://icon.horse/icon/angrybirds.com",
+    "jawaban": "Angry Birds"
+  },
+  {
+    "img": "https://icon.horse/icon/cuttherope.net",
+    "jawaban": "Cut the Rope"
+  },
+  {
+    "img": "https://icon.horse/icon/talkingtomandfriends.com",
+    "jawaban": "Talking Tom"
+  },
+  {
+    "img": "https://icon.horse/icon/playpkxd.com",
+    "jawaban": "PK XD"
+  },
+  {
+    "img": "https://icon.horse/icon/tocaboca.com",
+    "jawaban": "Toca Boca"
+  },
+  {
+    "img": "https://icon.horse/icon/thatskygame.com",
+    "jawaban": "Sky Children of the Light"
+  },
+  {
+    "img": "https://icon.horse/icon/pokemongolive.com",
+    "jawaban": "Pokemon GO"
+  },
+  {
+    "img": "https://icon.horse/icon/tetris.com",
+    "jawaban": "Tetris"
+  },
+  {
+    "img": "https://icon.horse/icon/pacman.com",
+    "jawaban": "Pac Man"
+  },
+  {
+    "img": "https://icon.horse/icon/sonicthehedgehog.com",
+    "jawaban": "Sonic"
+  },
+  {
+    "img": "https://icon.horse/icon/mario.nintendo.com",
+    "jawaban": "Super Mario"
+  },
+  {
+    "img": "https://icon.horse/icon/zelda.nintendo.com",
+    "jawaban": "Zelda"
+  },
+  {
+    "img": "https://icon.horse/icon/animal-crossing.com",
+    "jawaban": "Animal Crossing"
+  },
+  {
+    "img": "https://icon.horse/icon/kirby.nintendo.com",
+    "jawaban": "Kirby"
+  },
+  {
+    "img": "https://icon.horse/icon/splatoon.nintendo.com",
+    "jawaban": "Splatoon"
+  },
+  {
+    "img": "https://icon.horse/icon/smashbros.com",
+    "jawaban": "Smash Bros"
+  },
+  {
+    "img": "https://icon.horse/icon/topeleven.com",
+    "jawaban": "Top Eleven"
+  },
+  {
+    "img": "https://icon.horse/icon/footballmanager.com",
+    "jawaban": "Football Manager"
+  },
+  {
+    "img": "https://icon.horse/icon/nba.2k.com",
+    "jawaban": "NBA 2K"
+  },
+  {
+    "img": "https://icon.horse/icon/rocketleague.com",
+    "jawaban": "Rocket League"
+  },
+  {
+    "img": "https://icon.horse/icon/asphaltlegendsunite.com",
+    "jawaban": "Asphalt"
+  },
+  {
+    "img": "https://icon.horse/icon/needforspeed.com",
+    "jawaban": "Need for Speed"
+  },
+  {
+    "img": "https://icon.horse/icon/forza.net",
+    "jawaban": "Forza Horizon"
+  },
+  {
+    "img": "https://icon.horse/icon/granturismo.com",
+    "jawaban": "Gran Turismo"
+  },
+  {
+    "img": "https://icon.horse/icon/eurotrucksimulator2.com",
+    "jawaban": "Euro Truck Simulator 2"
+  },
+  {
+    "img": "https://icon.horse/icon/flightsimulator.com",
+    "jawaban": "Flight Simulator"
+  },
+  {
+    "img": "https://icon.horse/icon/farming-simulator.com",
+    "jawaban": "Farming Simulator"
+  },
+  {
+    "img": "https://icon.horse/icon/tekken.com",
+    "jawaban": "Tekken"
+  },
+  {
+    "img": "https://icon.horse/icon/streetfighter.com",
+    "jawaban": "Street Fighter"
+  },
+  {
+    "img": "https://icon.horse/icon/mortalkombat.com",
     "jawaban": "Mortal Kombat"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/osu.png",
+    "img": "https://icon.horse/icon/brawlhalla.com",
+    "jawaban": "Brawlhalla"
+  },
+  {
+    "img": "https://icon.horse/icon/guiltygear.com",
+    "jawaban": "Guilty Gear"
+  },
+  {
+    "img": "https://icon.horse/icon/osu.ppy.sh",
     "jawaban": "Osu"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/vrchat.png",
+    "img": "https://icon.horse/icon/colorfulstage.com",
+    "jawaban": "Colorful Stage"
+  },
+  {
+    "img": "https://icon.horse/icon/vrchat.com",
     "jawaban": "VRChat"
   },
   {
-    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/game/rec-room.png",
+    "img": "https://icon.horse/icon/recroom.com",
     "jawaban": "Rec Room"
+  },
+  {
+    "img": "https://icon.horse/icon/gmod.facepunch.com",
+    "jawaban": "Garrys Mod"
+  },
+  {
+    "img": "https://icon.horse/icon/l4d.com",
+    "jawaban": "Left 4 Dead 2"
+  },
+  {
+    "img": "https://icon.horse/icon/teamfortress.com",
+    "jawaban": "Team Fortress 2"
   }
 ]

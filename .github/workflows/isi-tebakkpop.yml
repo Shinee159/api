@@ -1,0 +1,356 @@
+name: Isi Tebak K-Pop
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-kpop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ambil foto idol K-Pop dari Wikipedia/Commons & simpan ke repo
+        run: |
+          node << 'EOF'
+          const fs = require("fs");
+          const path = require("path");
+
+          const repo = process.env.GITHUB_REPOSITORY;
+          const branch = process.env.GITHUB_REF_NAME || "main";
+          const jsonPath = "api/game/tebakkpop.json";
+          const outDir = "api/game/icons/kpop";
+          const UA = `TebakKpopBot/1.0 (https://github.com/${repo})`;
+
+          const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+          const idols = [
+            // BTS
+            ["RM", "RM_(rapper)", "RM BTS"],
+            ["Jin", "Jin_(singer)", "Jin BTS"],
+            ["Suga", "Suga_(rapper)", "Suga BTS"],
+            ["J-Hope", "J-Hope", "J-Hope BTS"],
+            ["Jimin", "Jimin", "Jimin BTS"],
+            ["V", "V_(singer)", "V BTS"],
+            ["Jungkook", "Jungkook", "Jungkook BTS"],
+            // BLACKPINK
+            ["Jisoo", "Jisoo", "Jisoo Blackpink"],
+            ["Jennie", "Jennie_(singer)", "Jennie Blackpink"],
+            ["Rose", "Rosé_(singer)", "Rose Blackpink"],
+            ["Lisa", "Lisa_(rapper)", "Lisa Blackpink"],
+            // TWICE
+            ["Nayeon", "Nayeon", "Nayeon Twice"],
+            ["Jeongyeon", "Jeongyeon", "Jeongyeon Twice"],
+            ["Momo", "Momo_(singer)", "Momo Twice"],
+            ["Sana", "Sana_(singer)", "Sana Twice"],
+            ["Jihyo", "Jihyo", "Jihyo Twice"],
+            ["Mina", "Mina_(Japanese_singer)", "Mina Twice"],
+            ["Dahyun", "Dahyun", "Dahyun Twice"],
+            ["Chaeyoung", "Chaeyoung", "Chaeyoung Twice"],
+            ["Tzuyu", "Tzuyu", "Tzuyu Twice"],
+            // EXO
+            ["Xiumin", "Xiumin", "Xiumin EXO"],
+            ["Suho", "Suho", "Suho EXO"],
+            ["Lay", "Lay_Zhang", "Lay Zhang EXO"],
+            ["Baekhyun", "Byun_Baek-hyun", "Baekhyun EXO"],
+            ["Chen", "Chen_(singer)", "Chen EXO"],
+            ["Chanyeol", "Park_Chan-yeol", "Chanyeol EXO"],
+            ["DO", "D.O._(entertainer)", "D.O. EXO"],
+            ["Kai", "Kai_(entertainer)", "Kai EXO"],
+            ["Sehun", "Oh_Se-hun", "Sehun EXO"],
+            // SEVENTEEN
+            ["SCoups", "S.Coups", "S.Coups Seventeen"],
+            ["Jeonghan", "Jeonghan", "Jeonghan Seventeen"],
+            ["Joshua", "Joshua_(singer)", "Joshua Seventeen"],
+            ["Jun", "Wen_Junhui", "Jun Seventeen"],
+            ["Hoshi", "Hoshi_(singer)", "Hoshi Seventeen"],
+            ["Wonwoo", "Wonwoo", "Wonwoo Seventeen"],
+            ["Woozi", "Woozi", "Woozi Seventeen"],
+            ["The8", "The8", "The8 Seventeen"],
+            ["Mingyu", "Mingyu", "Mingyu Seventeen"],
+            ["DK", "DK_(singer)", "DK Seventeen"],
+            ["Seungkwan", "Seungkwan", "Seungkwan Seventeen"],
+            ["Vernon", "Vernon_(rapper)", "Vernon Seventeen"],
+            ["Dino", "Dino_(singer)", "Dino Seventeen"],
+            // Stray Kids
+            ["Bang Chan", "Bang_Chan", "Bang Chan Stray Kids"],
+            ["Lee Know", "Lee_Know", "Lee Know Stray Kids"],
+            ["Changbin", "Changbin", "Changbin Stray Kids"],
+            ["Hyunjin", "Hyunjin", "Hyunjin Stray Kids"],
+            ["Han", "Han_(rapper)", "Han Stray Kids"],
+            ["Felix", "Felix_(rapper)", "Felix Stray Kids"],
+            ["Seungmin", "Seungmin", "Seungmin Stray Kids"],
+            ["IN", "I.N_(singer)", "I.N Stray Kids"],
+            // aespa
+            ["Karina", "Karina_(South_Korean_singer)", "Karina aespa"],
+            ["Giselle", "Giselle_(singer)", "Giselle aespa"],
+            ["Winter", "Winter_(singer)", "Winter aespa"],
+            ["Ningning", "Ningning", "Ningning aespa"],
+            // IVE
+            ["Yujin", "An_Yu-jin", "An Yujin IVE"],
+            ["Gaeul", "Gaeul", "Gaeul IVE"],
+            ["Rei", "Rei_(singer)", "Rei IVE"],
+            ["Wonyoung", "Jang_Won-young", "Jang Wonyoung IVE"],
+            ["Liz", "Liz_(singer)", "Liz IVE"],
+            ["Leeseo", "Leeseo", "Leeseo IVE"],
+            // NewJeans
+            ["Minji", "Minji_(singer)", "Minji NewJeans"],
+            ["Hanni", "Hanni_(singer)", "Hanni NewJeans"],
+            ["Danielle", "Danielle_(singer)", "Danielle NewJeans"],
+            ["Haerin", "Haerin", "Haerin NewJeans"],
+            ["Hyein", "Hyein", "Hyein NewJeans"],
+            // LE SSERAFIM
+            ["Sakura", "Sakura_Miyawaki", "Sakura Le Sserafim"],
+            ["Chaewon", "Kim_Chae-won_(singer,_born_2000)", "Kim Chaewon Le Sserafim"],
+            ["Yunjin", "Huh_Yun-jin", "Huh Yunjin Le Sserafim"],
+            ["Kazuha", "Kazuha_(singer)", "Kazuha Le Sserafim"],
+            ["Eunchae", "Hong_Eun-chae", "Hong Eunchae Le Sserafim"],
+            // ITZY
+            ["Yeji", "Yeji_(singer)", "Yeji ITZY"],
+            ["Lia", "Lia_(singer)", "Lia ITZY"],
+            ["Ryujin", "Ryujin", "Ryujin ITZY"],
+            ["Chaeryeong", "Chaeryeong", "Chaeryeong ITZY"],
+            ["Yuna", "Yuna_(singer,_born_2003)", "Yuna ITZY"],
+            // TXT
+            ["Soobin", "Soobin_(singer)", "Soobin TXT"],
+            ["Yeonjun", "Yeonjun", "Yeonjun TXT"],
+            ["Beomgyu", "Beomgyu", "Beomgyu TXT"],
+            ["Taehyun", "Taehyun", "Taehyun TXT"],
+            ["Hueningkai", "Hueningkai", "Hueningkai TXT"],
+            // ENHYPEN
+            ["Jungwon", "Jungwon", "Jungwon Enhypen"],
+            ["Heeseung", "Heeseung", "Heeseung Enhypen"],
+            ["Jay", "Jay_(singer)", "Jay Enhypen"],
+            ["Jake", "Jake_(singer)", "Jake Enhypen"],
+            ["Sunghoon", "Park_Sung-hoon_(singer)", "Sunghoon Enhypen"],
+            ["Sunoo", "Sunoo", "Sunoo Enhypen"],
+            ["Niki", "Ni-ki", "Ni-ki Enhypen"],
+            // ATEEZ
+            ["Hongjoong", "Hongjoong", "Hongjoong Ateez"],
+            ["Seonghwa", "Seonghwa", "Seonghwa Ateez"],
+            ["Yunho", "Yunho_(singer,_born_1999)", "Yunho Ateez"],
+            ["Yeosang", "Yeosang", "Yeosang Ateez"],
+            ["Choi San", "San_(singer)", "Choi San Ateez"],
+            ["Mingi", "Mingi", "Mingi Ateez"],
+            ["Wooyoung", "Wooyoung_(singer,_born_1999)", "Wooyoung Ateez"],
+            ["Jongho", "Jongho", "Jongho Ateez"],
+            // Red Velvet
+            ["Irene", "Irene_(singer)", "Irene Red Velvet"],
+            ["Seulgi", "Seulgi", "Seulgi Red Velvet"],
+            ["Wendy", "Wendy_(singer)", "Wendy Red Velvet"],
+            ["Joy", "Joy_(singer)", "Joy Red Velvet"],
+            ["Yeri", "Yeri_(singer)", "Yeri Red Velvet"],
+            // NCT
+            ["Taeyong", "Taeyong", "Taeyong NCT"],
+            ["Mark", "Mark_(rapper)", "Mark Lee NCT"],
+            ["Jaehyun", "Jaehyun_(singer)", "Jaehyun NCT"],
+            ["Haechan", "Haechan", "Haechan NCT"],
+            ["Jaemin", "Na_Jae-min", "Jaemin NCT"],
+            ["Jeno", "Jeno_(singer)", "Jeno NCT"],
+            ["Renjun", "Renjun", "Renjun NCT"],
+            ["Jisung", "Jisung_(singer)", "Jisung NCT"],
+            ["Chenle", "Chenle", "Chenle NCT"],
+            ["Doyoung", "Doyoung", "Doyoung NCT"],
+            ["Ten", "Ten_(singer)", "Ten NCT"],
+            ["Johnny", "Johnny_(singer)", "Johnny NCT"],
+            ["Yuta", "Yuta_Nakamoto", "Yuta NCT"],
+            ["Jungwoo", "Jungwoo_(singer)", "Jungwoo NCT"],
+            // TREASURE
+            ["Hyunsuk", "Choi_Hyun-suk", "Choi Hyunsuk Treasure"],
+            ["Jihoon", "Park_Ji-hoon_(singer,_born_2000)", "Jihoon Treasure"],
+            ["Yoshi", "Yoshi_(rapper)", "Yoshi Treasure"],
+            ["Junkyu", "Junkyu", "Junkyu Treasure"],
+            ["Asahi", "Asahi_(singer)", "Asahi Treasure"],
+            ["Haruto", "Haruto_(rapper)", "Haruto Treasure"],
+            ["Jeongwoo", "Park_Jeong-woo", "Park Jeongwoo Treasure"],
+            ["Junghwan", "So_Jung-hwan", "So Junghwan Treasure"],
+            // BABYMONSTER
+            ["Ruka", "", "Ruka Babymonster"],
+            ["Pharita", "", "Pharita Babymonster"],
+            ["Asa", "", "Asa Babymonster"],
+            ["Ahyeon", "", "Ahyeon Babymonster"],
+            ["Rami", "", "Rami Babymonster"],
+            ["Rora", "", "Rora Babymonster"],
+            ["Chiquita", "", "Chiquita Babymonster"],
+            // ILLIT
+            ["Yunah", "", "Yunah ILLIT"],
+            ["Minju", "", "Minju ILLIT"],
+            ["Moka", "", "Moka ILLIT"],
+            ["Wonhee", "", "Wonhee ILLIT"],
+            ["Iroha", "", "Iroha ILLIT"],
+            // NMIXX
+            ["Lily", "Lily_(singer)", "Lily NMIXX"],
+            ["Haewon", "Haewon", "Haewon NMIXX"],
+            ["Sullyoon", "Sullyoon", "Sullyoon NMIXX"],
+            ["Bae", "", "Bae NMIXX"],
+            ["Jiwoo", "", "Jiwoo NMIXX"],
+            ["Kyujin", "", "Kyujin NMIXX"],
+            // (G)I-DLE
+            ["Soyeon", "Jeon_So-yeon", "Soyeon G-IDLE"],
+            ["Miyeon", "Miyeon", "Miyeon G-IDLE"],
+            ["Minnie", "Minnie_(singer)", "Minnie G-IDLE"],
+            ["Yuqi", "Yuqi", "Yuqi G-IDLE"],
+            ["Shuhua", "Shuhua", "Shuhua G-IDLE"],
+            // ZEROBASEONE
+            ["Sung Hanbin", "Sung_Han-bin", "Sung Hanbin Zerobaseone"],
+            ["Kim Jiwoong", "Kim_Ji-woong", "Kim Jiwoong Zerobaseone"],
+            ["Zhang Hao", "Zhang_Hao", "Zhang Hao Zerobaseone"],
+            ["Seok Matthew", "", "Seok Matthew Zerobaseone"],
+            ["Ricky", "", "Ricky Zerobaseone"],
+            ["Han Yujin", "", "Han Yujin Zerobaseone"],
+            // RIIZE
+            ["Shotaro", "Shotaro_(singer)", "Shotaro RIIZE"],
+            ["Eunseok", "", "Eunseok RIIZE"],
+            ["Sungchan", "Sungchan", "Sungchan RIIZE"],
+            ["Wonbin", "Wonbin_(singer)", "Wonbin RIIZE"],
+            ["Sohee", "", "Sohee RIIZE"],
+            ["Anton", "Anton_(singer)", "Anton RIIZE"],
+            // BOYNEXTDOOR, KISS OF LIFE, Hearts2Hearts
+            ["Taesan", "", "Taesan Boynextdoor"],
+            ["Woonhak", "", "Woonhak Boynextdoor"],
+            ["Natty", "Natty_(singer)", "Natty Kiss of Life"],
+            ["Julie", "", "Julie Kiss of Life"],
+            ["Belle", "", "Belle Kiss of Life"],
+            ["Haneul", "", "Haneul Kiss of Life"],
+            ["Ian", "", "Ian Hearts2Hearts"],
+            ["Yeon", "", "Yeon Hearts2Hearts"],
+            ["Carmen", "", "Carmen Hearts2Hearts"],
+            // BIGBANG, SNSD, SHINee, GOT7, MAMAMOO & Solois
+            ["G-Dragon", "G-Dragon", "G-Dragon BigBang"],
+            ["Taeyang", "Taeyang", "Taeyang BigBang"],
+            ["Daesung", "Daesung", "Daesung BigBang"],
+            ["Taeyeon", "Taeyeon", "Taeyeon SNSD"],
+            ["Yoona", "Im_Yoon-ah", "Yoona SNSD"],
+            ["Tiffany", "Tiffany_Young", "Tiffany Young SNSD"],
+            ["Seohyun", "Seohyun", "Seohyun SNSD"],
+            ["Onew", "Onew", "Onew SHINee"],
+            ["Key", "Key_(entertainer)", "Key SHINee"],
+            ["Minho", "Choi_Min-ho", "Minho SHINee"],
+            ["Taemin", "Lee_Tae-min", "Taemin SHINee"],
+            ["Jackson Wang", "Jackson_Wang", "Jackson Wang GOT7"],
+            ["BamBam", "BamBam_(singer)", "BamBam GOT7"],
+            ["Jinyoung", "Park_Jin-young_(entertainer,_born_1994)", "Jinyoung GOT7"],
+            ["Solar", "Solar_(singer)", "Solar Mamamoo"],
+            ["Moonbyul", "Moonbyul", "Moonbyul Mamamoo"],
+            ["Wheein", "Wheein", "Wheein Mamamoo"],
+            ["Hwasa", "Hwasa", "Hwasa Mamamoo"],
+            ["IU", "IU_(singer)", "IU singer"],
+            ["Jeon Somi", "Jeon_Somi", "Jeon Somi"],
+            ["Sunmi", "Sunmi", "Sunmi singer"],
+            ["Chungha", "Chungha", "Chungha singer"],
+            ["HyunA", "HyunA", "HyunA singer"],
+            ["Psy", "Psy", "Psy singer"],
+            ["Zico", "Zico_(rapper)", "Zico rapper"],
+            ["Bibi", "Bibi_(singer)", "Bibi Korean singer"],
+            ["Jessi", "Jessi_(musician)", "Jessi Korean singer"]
+          ];
+
+          async function fetchJson(url) {
+            const res = await fetch(url, {
+              headers: { "User-Agent": UA, "Accept": "application/json" },
+              signal: AbortSignal.timeout(15000),
+            });
+            if (!res.ok) return null;
+            return res.json();
+          }
+
+          async function getWikiImage(wikiTitle) {
+            if (!wikiTitle) return null;
+            const data = await fetchJson(
+              `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(wikiTitle)}`
+            );
+            const src = data?.thumbnail?.source || "";
+            if (data?.type === "standard" && /\.(jpe?g|png)/i.test(src) && !/\.svg/i.test(src)) {
+              return src;
+            }
+            return null;
+          }
+
+          async function getCommonsImage(query) {
+            const url = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(query)}&gsrlimit=5&prop=imageinfo&iiprop=url|mime&iiurlwidth=600&format=json`;
+            const data = await fetchJson(url);
+            const pages = Object.values(data?.query?.pages || {});
+            for (const p of pages) {
+              const title = (p.title || "").toLowerCase();
+              if (title.includes("logo") || title.includes("signature") || title.includes("icon")) continue;
+              const info = p.imageinfo?.[0];
+              if (!info) continue;
+              if (info.mime === "image/jpeg" || info.mime === "image/png") {
+                return info.thumburl || info.url;
+              }
+            }
+            return null;
+          }
+
+          (async () => {
+            fs.mkdirSync(outDir, { recursive: true });
+            const hasil = [];
+
+            for (const [jawaban, wiki, search] of idols) {
+              const slug = jawaban.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+              const fileName = `${slug}.jpg`;
+              const filePath = path.join(outDir, fileName);
+
+              // Lewati unduh ulang kalau file sudah pernah tersimpan
+              if (fs.existsSync(filePath) && fs.statSync(filePath).size > 2000) {
+                hasil.push({
+                  img: `https://raw.githubusercontent.com/${repo}/${branch}/${outDir}/${fileName}`,
+                  jawaban,
+                });
+                continue;
+              }
+
+              try {
+                let imgUrl = await getWikiImage(wiki);
+                if (!imgUrl) imgUrl = await getCommonsImage(search);
+                if (!imgUrl) {
+                  console.warn(`Foto tidak ditemukan: ${jawaban}`);
+                  continue;
+                }
+
+                const imgRes = await fetch(imgUrl, {
+                  headers: { "User-Agent": UA },
+                  signal: AbortSignal.timeout(15000),
+                });
+                const ct = imgRes.headers.get("content-type") || "";
+                if (!imgRes.ok || !ct.startsWith("image/")) {
+                  console.warn(`Gagal unduh [${jawaban}]: HTTP ${imgRes.status}`);
+                  continue;
+                }
+
+                const buf = Buffer.from(await imgRes.arrayBuffer());
+                if (buf.length < 2000) continue;
+
+                fs.writeFileSync(filePath, buf);
+                hasil.push({
+                  img: `https://raw.githubusercontent.com/${repo}/${branch}/${outDir}/${fileName}`,
+                  jawaban,
+                });
+                console.log(`OK [${hasil.length}] ${jawaban}`);
+              } catch (err) {
+                console.warn(`Error [${jawaban}]:`, err.message);
+              }
+
+              await sleep(200);
+            }
+
+            fs.writeFileSync(jsonPath, JSON.stringify(hasil, null, 2));
+            console.log(`Selesai! Total tersimpan di tebakkpop.json: ${hasil.length} idol.`);
+          })();
+          EOF
+
+      - name: Commit hasil ke GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api/game/
+          git diff --staged --quiet || git commit -m "Update tebakkpop.json dengan foto lokal anti-404"
+          git push

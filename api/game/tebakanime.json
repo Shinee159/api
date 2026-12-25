@@ -1,82 +1,2002 @@
 [
-    {
-     "img":"https://myanimelist.net/images/characters/14/262063.jpg", 
-     "jawaban":"Asuna"
-    }, 
-    {
-     "img":"https://myanimelist.net/images/characters/16/433052.jpg", 
-     "jawaban":"Zenitsu"
-    }, 
-    {
-     "img":"https://myanimelist.net/images/characters/2/95388.jpg", 
-     "jawaban":"Jiraiya"
-    }, 
-    {
-     "img":"https://myanimelist.net/images/characters/16/360795.jpg", 
-     "jawaban":"Ranga"
-    }, 
-    {
-     "img":"https://myanimelist.net/images/characters/13/346521.jpg", 
-     "jawaban":"Sasuke"
-    }, 
-    {
-     "img":"https://myanimelist.net/images/characters/5/382190.jpg", 
-     "jawaban":"Milim"
-    }, 
-    {
-     "img":"https://myanimelist.net/images/characters/11/294388.jpg", 
-     "jawaban":"Saitama"
-    }, 
-    {
-     "img":"https://myanimelist.net/images/characters/11/361222.jpg", 
-     "jawaban":"Goku"
-    }, 
-    {
-     "img":"https://myanimelist.net/images/characters/14/384885.jpg", 
-     "jawaban":"Shion"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/9/384826.jpg", 
-     "jawaban":"Giyuu Tomioka"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/6/467646.jpg", 
-     "jawaban":"Yuji Itadori"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/10/81278.jpg", 
-     "jawaban":"Pikachu"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/10/423443.jpg", 
-     "jawaban":"Kyoujurou Rengoku"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/10/34781.jpg", 
-     "jawaban":"Rock Lee"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/14/87812.jpg", 
-     "jawaban":"Misaki AYUZAWA"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/12/46863.jpg", 
-     "jawaban":"Vegeta"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/6/432955.jpg", 
-     "jawaban":"Megumi FUSHIGURO"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/14/128074.jpg", 
-     "jawaban":"Minato NAMIKAZE"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/3/571434.jpg", 
-     "jawaban":"Hisoka"
-    },
-    {
-     "img":"https://myanimelist.net/images/characters/14/426983.jpg", 
-     "jawaban":"Gojo Satoru"
-    }
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-1.jpg",
+    "jawaban": "Asuna"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-2.jpg",
+    "jawaban": "Zenitsu"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-3.jpg",
+    "jawaban": "Jiraiya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-4.jpg",
+    "jawaban": "Ranga"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-5.jpg",
+    "jawaban": "Sasuke"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-6.jpg",
+    "jawaban": "Milim"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-7.jpg",
+    "jawaban": "Saitama"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-8.jpg",
+    "jawaban": "Goku"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-9.jpg",
+    "jawaban": "Shion"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-10.jpg",
+    "jawaban": "Giyuu Tomioka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-11.jpg",
+    "jawaban": "Yuji Itadori"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-12.jpg",
+    "jawaban": "Pikachu"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-13.jpg",
+    "jawaban": "Kyoujurou Rengoku"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-14.jpg",
+    "jawaban": "Rock Lee"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-15.jpg",
+    "jawaban": "Misaki AYUZAWA"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-16.jpg",
+    "jawaban": "Vegeta"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-17.jpg",
+    "jawaban": "Megumi FUSHIGURO"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-18.jpg",
+    "jawaban": "Minato NAMIKAZE"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-19.jpg",
+    "jawaban": "Hisoka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/orig-20.jpg",
+    "jawaban": "Gojo Satoru"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-21.png",
+    "jawaban": "Satoru Gojou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-22.png",
+    "jawaban": "Levi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-23.png",
+    "jawaban": "Luffy Monkey"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-24.jpg",
+    "jawaban": "Killua Zoldyck"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-25.jpg",
+    "jawaban": "Eren Yeager"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-26.png",
+    "jawaban": "Zoro Roronoa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-27.png",
+    "jawaban": "Lelouch Lamperouge"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-28.png",
+    "jawaban": "L Lawliet"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-29.jpg",
+    "jawaban": "Emilia"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-30.png",
+    "jawaban": "Ken Kaneki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-31.png",
+    "jawaban": "Mikasa Ackerman"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-32.png",
+    "jawaban": "Arataka Reigen"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-33.png",
+    "jawaban": "Guts"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-34.png",
+    "jawaban": "Maomao"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-35.png",
+    "jawaban": "Frieren"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-36.png",
+    "jawaban": "Kurisu Makise"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-37.png",
+    "jawaban": "Thorfinn Karlsefni"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-38.png",
+    "jawaban": "Itachi Uchiha"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-39.png",
+    "jawaban": "Makima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-40.png",
+    "jawaban": "Kakashi Hatake"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-41.png",
+    "jawaban": "Yuuji Itadori"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-42.png",
+    "jawaban": "Mai Sakurajima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-43.png",
+    "jawaban": "Rintarou Okabe"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-44.png",
+    "jawaban": "Kurapika"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-45.png",
+    "jawaban": "Denji"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-46.png",
+    "jawaban": "Light Yagami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-47.png",
+    "jawaban": "Violet Evergarden"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-48.png",
+    "jawaban": "Power"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-49.png",
+    "jawaban": "Kaguya Shinomiya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-50.png",
+    "jawaban": "Shigeo Kageyama"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-51.jpg",
+    "jawaban": "Edward Elric"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-52.png",
+    "jawaban": "Naruto Uzumaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-53.png",
+    "jawaban": "Tanjirou Kamado"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-54.png",
+    "jawaban": "Shouto Todoroki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-55.png",
+    "jawaban": "Sakura Matou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-56.png",
+    "jawaban": "Katsuki Bakugou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-57.png",
+    "jawaban": "Marin Kitagawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-58.png",
+    "jawaban": "Joseph Joestar"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-59.png",
+    "jawaban": "Megumin"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-60.png",
+    "jawaban": "Askeladd"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-61.png",
+    "jawaban": "Rem"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-62.png",
+    "jawaban": "Osamu Dazai"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-63.png",
+    "jawaban": "Subaru Natsuki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-64.png",
+    "jawaban": "Chika Fujiwara"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-65.png",
+    "jawaban": "Gintoki Sakata"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-66.png",
+    "jawaban": "Itsuki Nakano"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-67.jpg",
+    "jawaban": "Gon Freecss"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-68.png",
+    "jawaban": "Ichigo"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-69.png",
+    "jawaban": "Kiyotaka Ayanokouji"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-70.png",
+    "jawaban": "Senkuu Ishigami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-71.png",
+    "jawaban": "Sanji"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-72.png",
+    "jawaban": "Nezuko Kamado"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-73.png",
+    "jawaban": "Kusuo Saiki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-74.png",
+    "jawaban": "Zero Two"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-75.jpg",
+    "jawaban": "Inosuke Hashibira"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-76.png",
+    "jawaban": "Miko Iino"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-77.png",
+    "jawaban": "Izuku Midoriya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-78.png",
+    "jawaban": "Jin-U Seong"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-79.png",
+    "jawaban": "Asuka Langley Souryuu"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-80.png",
+    "jawaban": "Ichigo Kurosaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-81.png",
+    "jawaban": "Aki Hayakawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-82.png",
+    "jawaban": "Robin Nico"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-83.png",
+    "jawaban": "Shouyou Hinata"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-84.png",
+    "jawaban": "Izumi Miyamura"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-85.jpg",
+    "jawaban": "Hitagi Senjougahara"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-86.png",
+    "jawaban": "Armin Arlert"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-87.png",
+    "jawaban": "Roy Mustang"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-88.png",
+    "jawaban": "Hisoka Morow"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-89.png",
+    "jawaban": "Yuu Ishigami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-90.png",
+    "jawaban": "Hange Zoe"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-91.png",
+    "jawaban": "Yor Forger"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-92.png",
+    "jawaban": "Spike Spiegel"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-93.png",
+    "jawaban": "Joutarou Kuujou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-94.png",
+    "jawaban": "Zenitsu Agatsuma"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-95.png",
+    "jawaban": "Kento Nanami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-96.png",
+    "jawaban": "Shinobu Oshino"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-97.png",
+    "jawaban": "Sasuke Uchiha"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-98.png",
+    "jawaban": "Nobara Kugisaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-99.png",
+    "jawaban": "Rimuru Tempest"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-100.png",
+    "jawaban": "Anya Forger"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-101.png",
+    "jawaban": "Erwin Smith"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-102.png",
+    "jawaban": "Maki Zenin"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-103.png",
+    "jawaban": "Tobio Kageyama"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-104.png",
+    "jawaban": "Yato"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-105.png",
+    "jawaban": "Rin Toosaka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-106.png",
+    "jawaban": "Hachiman Hikigaya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-107.png",
+    "jawaban": "Hitori Gotou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-108.jpg",
+    "jawaban": "Homura Akemi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-109.png",
+    "jawaban": "Koyomi Araragi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-110.png",
+    "jawaban": "Sukuna"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-111.png",
+    "jawaban": "Artoria Pendragon"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-112.png",
+    "jawaban": "Shouko Nishimiya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-113.png",
+    "jawaban": "Kyouko Hori"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-114.jpg",
+    "jawaban": "Rei Ayanami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-115.png",
+    "jawaban": "Kana Arima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-116.jpg",
+    "jawaban": "Yuuta Okkotsu"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-117.png",
+    "jawaban": "Miku Nakano"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-118.png",
+    "jawaban": "Shinji Ikari"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-119.png",
+    "jawaban": "Roxy Migurdia"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-120.jpg",
+    "jawaban": "Johan Liebert"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-121.png",
+    "jawaban": "Misato Katsuragi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-122.png",
+    "jawaban": "Shouya Ishida"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-123.png",
+    "jawaban": "Yami Sukehiro"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-124.png",
+    "jawaban": "C.C."
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-125.jpg",
+    "jawaban": "Yuu Nishinoya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-126.png",
+    "jawaban": "Sakuta Azusagawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-127.jpg",
+    "jawaban": "Karma Akabane"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-128.png",
+    "jawaban": "Ai Hayasaka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-129.png",
+    "jawaban": "Nino Nakano"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-130.png",
+    "jawaban": "Reze"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-131.png",
+    "jawaban": "Kyou Souma"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-132.png",
+    "jawaban": "Gyro Zeppeli"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-133.jpg",
+    "jawaban": "Law Trafalgar"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-134.png",
+    "jawaban": "Asuna Yuuki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-135.png",
+    "jawaban": "Vladilena Milizé"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-136.png",
+    "jawaban": "Nami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-137.png",
+    "jawaban": "Loid Forger"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-138.jpg",
+    "jawaban": "Ray"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-139.jpg",
+    "jawaban": "Kenma Kozume"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-140.png",
+    "jawaban": "Phosphophyllite"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-141.png",
+    "jawaban": "Manjirou Sano"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-142.png",
+    "jawaban": "Gokuu Son"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-143.png",
+    "jawaban": "Toge Inumaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-144.jpg",
+    "jawaban": "Chrollo Lucilfer"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-145.png",
+    "jawaban": "Koro-sensei"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-146.png",
+    "jawaban": "Yukino Yukinoshita"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-147.png",
+    "jawaban": "Musashi Miyamoto"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-148.png",
+    "jawaban": "Asta"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-149.jpg",
+    "jawaban": "Kurena Kukumila"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-150.png",
+    "jawaban": "Dio Brando"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-151.png",
+    "jawaban": "Mami Nanami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-152.png",
+    "jawaban": "Gabi Braun"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-153.png",
+    "jawaban": "Shinobu Kochou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-154.png",
+    "jawaban": "Kaori Miyazono"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-155.png",
+    "jawaban": "Tooru Oikawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-156.png",
+    "jawaban": "Kazuma Satou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-157.png",
+    "jawaban": "Ash Lynx"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-158.png",
+    "jawaban": "Meruem"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-159.png",
+    "jawaban": "Kamina"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-160.png",
+    "jawaban": "Shouta Aizawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-161.jpg",
+    "jawaban": "Lucy"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-162.png",
+    "jawaban": "Miyuki Shirogane"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-163.png",
+    "jawaban": "Yumeko Jabami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-164.png",
+    "jawaban": "Kazuto Kirigaya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-165.png",
+    "jawaban": "Tooru Honda"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-166.jpg",
+    "jawaban": "Ace Portgas"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-167.jpg",
+    "jawaban": "Jousuke Higashikata"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-168.png",
+    "jawaban": "Hanako"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-169.png",
+    "jawaban": "Fern"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-170.png",
+    "jawaban": "Kenzou Tenma"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-171.jpg",
+    "jawaban": "Chopper Tony Tony"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-172.jpg",
+    "jawaban": "Howl"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-173.png",
+    "jawaban": "Tatsumaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-174.jpg",
+    "jawaban": "Shikamaru Nara"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-175.png",
+    "jawaban": "Taiga Aisaka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-176.png",
+    "jawaban": "Rudeus Greyrat"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-177.png",
+    "jawaban": "Yoshikage Kira"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-178.jpg",
+    "jawaban": "Sasha Blouse"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-179.png",
+    "jawaban": "Touka Kirishima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-180.png",
+    "jawaban": "Kisuke Urahara"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-181.png",
+    "jawaban": "Griffith"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-182.png",
+    "jawaban": "Suguru Getou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-183.jpg",
+    "jawaban": "Simon"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-184.png",
+    "jawaban": "Aqua"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-185.png",
+    "jawaban": "Ryuuko Matoi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-186.png",
+    "jawaban": "Revy"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-187.png",
+    "jawaban": "Kei Tsukishima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-188.png",
+    "jawaban": "Nana Oosaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-189.png",
+    "jawaban": "Jolyne Kuujou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-190.png",
+    "jawaban": "Lain Iwakura"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-191.png",
+    "jawaban": "Tengen Uzui"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-192.jpg",
+    "jawaban": "Kurumi Tokisaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-193.png",
+    "jawaban": "Shinei Nouzen"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-194.png",
+    "jawaban": "Reiner Braun"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-195.png",
+    "jawaban": "Rikka Takanashi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-196.png",
+    "jawaban": "Shouko Komi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-197.png",
+    "jawaban": "Tsubasa Hanekawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-198.jpg",
+    "jawaban": "Touji Fushiguro"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-199.png",
+    "jawaban": "Ban"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-200.png",
+    "jawaban": "Gaara"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-201.jpg",
+    "jawaban": "Johnny Joestar"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-202.png",
+    "jawaban": "Gilgamesh"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-203.png",
+    "jawaban": "Rukia Kuchiki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-204.png",
+    "jawaban": "Eris Boreas Greyrat"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-205.jpg",
+    "jawaban": "Alphonse Elric"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-206.png",
+    "jawaban": "Juuzou Suzuya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-207.jpg",
+    "jawaban": "Ryuk"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-208.png",
+    "jawaban": "Momo Ayase"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-209.png",
+    "jawaban": "Misa Amane"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-210.png",
+    "jawaban": "Eikichi Onizuka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-211.png",
+    "jawaban": "Aoi Toudou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-212.png",
+    "jawaban": "Ranpo Edogawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-213.png",
+    "jawaban": "Houtarou Oreki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-214.jpg",
+    "jawaban": "Toshinori Yagi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-215.png",
+    "jawaban": "Yoruichi Shihouin"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-216.png",
+    "jawaban": "Sousuke Aizen"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-217.png",
+    "jawaban": "Akame"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-218.jpg",
+    "jawaban": "Erza Scarlet"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-219.png",
+    "jawaban": "Chisato Nishikigi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-220.png",
+    "jawaban": "Wolfgang Grimmer"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-221.png",
+    "jawaban": "Koutarou Bokuto"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-222.jpg",
+    "jawaban": "Cid Kagenou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-223.jpg",
+    "jawaban": "Holo"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-224.jpg",
+    "jawaban": "Norman"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-225.png",
+    "jawaban": "Nagisa Shiota"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-226.jpg",
+    "jawaban": "Eijirou Kirishima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-227.jpg",
+    "jawaban": "Souma Yukihira"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-228.png",
+    "jawaban": "Chifuyu Matsuno"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-229.png",
+    "jawaban": "Giorno Giovanna"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-230.png",
+    "jawaban": "Rohan Kishibe"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-231.png",
+    "jawaban": "Ken Ryuuguji"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-232.png",
+    "jawaban": "Nijika Ijichi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-233.jpg",
+    "jawaban": "Tetsurou Kuroo"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-234.png",
+    "jawaban": "Nazuna Nanakusa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-235.png",
+    "jawaban": "Faye Valentine"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-236.png",
+    "jawaban": "Chuuya Nakahara"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-237.png",
+    "jawaban": "Kiritsugu Emiya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-238.png",
+    "jawaban": "Bruno Bucciarati"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-239.png",
+    "jawaban": "Hina Chouno"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-240.png",
+    "jawaban": "Death the Kid"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-241.jpg",
+    "jawaban": "Benimaru Shinmon"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-242.png",
+    "jawaban": "Raphtalia"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-243.jpg",
+    "jawaban": "Usopp"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-244.png",
+    "jawaban": "Chizuru Ichinose"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-245.png",
+    "jawaban": "Esdeath"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-246.png",
+    "jawaban": "Mitsuri Kanroji"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-247.jpg",
+    "jawaban": "Leorio Paradinight"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-248.jpg",
+    "jawaban": "Genos"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-249.png",
+    "jawaban": "Ryou Yamada"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-250.png",
+    "jawaban": "Legoshi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-251.png",
+    "jawaban": "Jean Kirstein"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-252.png",
+    "jawaban": "Chousou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-253.png",
+    "jawaban": "Akane Kurokawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-254.png",
+    "jawaban": "Meguru Bachira"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-255.png",
+    "jawaban": "Garou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-256.png",
+    "jawaban": "Ai Hoshino"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-257.png",
+    "jawaban": "Tanya Degurechaff"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-258.png",
+    "jawaban": "Rei Kiriyama"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-259.png",
+    "jawaban": "Hyakkimaru"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-260.png",
+    "jawaban": "Himiko Toga"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-261.png",
+    "jawaban": "Rias Gremory"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-262.png",
+    "jawaban": "Yui Hirasawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-263.jpg",
+    "jawaban": "Alucard"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-264.png",
+    "jawaban": "Yui Yuigahama"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-265.png",
+    "jawaban": "Mio Akiyama"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-266.jpg",
+    "jawaban": "Kenpachi Zaraki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-267.png",
+    "jawaban": "Nanachi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-268.png",
+    "jawaban": "Deishuu Kaiki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-269.png",
+    "jawaban": "Seishirou Nagi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-270.png",
+    "jawaban": "Yuno Gasai"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-271.png",
+    "jawaban": "Yoichi Isagi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-272.png",
+    "jawaban": "Kagura"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-273.jpg",
+    "jawaban": "Stark"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-274.png",
+    "jawaban": "Aira Shiratori"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-275.png",
+    "jawaban": "Hinata Hyuuga"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-276.png",
+    "jawaban": "Darkness"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-277.jpg",
+    "jawaban": "Asa Mitaka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-278.png",
+    "jawaban": "Echidna"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-279.png",
+    "jawaban": "Kaoruko Waguri"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-280.png",
+    "jawaban": "Mayuri Shiina"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-281.png",
+    "jawaban": "Kanna Kamui"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-282.png",
+    "jawaban": "Albedo"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-283.png",
+    "jawaban": "Iris"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-284.png",
+    "jawaban": "Shiro"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-285.png",
+    "jawaban": "Ochako Uraraka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-286.png",
+    "jawaban": "Shun Kaidou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-287.png",
+    "jawaban": "Shanks"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-288.jpg",
+    "jawaban": "Rin Okumura"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-289.png",
+    "jawaban": "Shinra Kusakabe"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-290.png",
+    "jawaban": "Dabi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-291.png",
+    "jawaban": "Emma"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-292.png",
+    "jawaban": "David Martinez"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-293.jpg",
+    "jawaban": "Aquamarine Hoshino"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-294.png",
+    "jawaban": "Takumi Usui"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-295.jpg",
+    "jawaban": "Nao Tomori"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-296.jpg",
+    "jawaban": "Tomura Shigaraki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-297.png",
+    "jawaban": "Vanitas"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-298.png",
+    "jawaban": "Natsu Dragneel"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-299.png",
+    "jawaban": "Koushi Sugawara"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-300.png",
+    "jawaban": "Naofumi Iwatani"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-301.png",
+    "jawaban": "Mikoto Misaka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-302.jpg",
+    "jawaban": "Rebecca"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-303.png",
+    "jawaban": "Tomoe"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-304.png",
+    "jawaban": "Vash the Stampede"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-305.png",
+    "jawaban": "Shirley Fenette"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-306.png",
+    "jawaban": "Reki Kyan"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-307.png",
+    "jawaban": "Punpun Onodera"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-308.jpg",
+    "jawaban": "Madoka Kaname"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-309.png",
+    "jawaban": "Sebastian Michaelis"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-310.png",
+    "jawaban": "Pain"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-311.png",
+    "jawaban": "Pochita"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-312.png",
+    "jawaban": "Elaina"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-313.png",
+    "jawaban": "Gabimaru"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-314.jpg",
+    "jawaban": "Kaworu Nagisa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-315.png",
+    "jawaban": "Momonga"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-316.png",
+    "jawaban": "Akeno Himejima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-317.png",
+    "jawaban": "Rio Futaba"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-318.jpg",
+    "jawaban": "Hak Son"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-319.png",
+    "jawaban": "Ais Wallenstein"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-320.png",
+    "jawaban": "Kobeni Higashiyama"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-321.png",
+    "jawaban": "Yona"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-322.png",
+    "jawaban": "Kanao Tsuyuri"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-323.png",
+    "jawaban": "Yotsuba Nakano"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-324.png",
+    "jawaban": "Kosaki Onodera"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-325.jpg",
+    "jawaban": "Tohru"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-326.png",
+    "jawaban": "Shirou Emiya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-327.png",
+    "jawaban": "Gen Asagiri"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-328.jpg",
+    "jawaban": "Kumiko Oumae"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-329.png",
+    "jawaban": "Muichirou Tokitou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-330.png",
+    "jawaban": "Shinoa Hiiragi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-331.png",
+    "jawaban": "Mafuyu Satou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-332.jpg",
+    "jawaban": "Noriaki Kakyouin"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-333.png",
+    "jawaban": "Brook"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-334.png",
+    "jawaban": "Hayase Nagatoro"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-335.png",
+    "jawaban": "Noelle Silva"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-336.png",
+    "jawaban": "Maka Albarn"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-337.png",
+    "jawaban": "Arthur Boyle"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-338.png",
+    "jawaban": "Ryuunosuke Akutagawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-339.png",
+    "jawaban": "Nana Komatsu"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-340.png",
+    "jawaban": "Mugen"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-341.jpg",
+    "jawaban": "Annie Leonhart"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-342.png",
+    "jawaban": "Rin Shima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-343.png",
+    "jawaban": "Langa Hasegawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-344.jpg",
+    "jawaban": "Akira Fudou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-345.png",
+    "jawaban": "Archer"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-346.jpg",
+    "jawaban": "Nadeko Sengoku"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-347.png",
+    "jawaban": "Kousei Arima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-348.png",
+    "jawaban": "Mikaela Hyakuya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-349.jpg",
+    "jawaban": "Jinshi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-350.png",
+    "jawaban": "Tamaki Suou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-351.png",
+    "jawaban": "Madara Uchiha"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-352.jpg",
+    "jawaban": "Haruhi Fujioka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-353.png",
+    "jawaban": "Denki Kaminari"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-354.png",
+    "jawaban": "Mitsuha Miyamizu"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-355.png",
+    "jawaban": "Shino Asada"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-356.png",
+    "jawaban": "Aguero Agnis Khun"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-357.png",
+    "jawaban": "Beatrice"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-358.png",
+    "jawaban": "Jean-Pierre Polnareff"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-359.png",
+    "jawaban": "Dok-Ja Kim"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-360.png",
+    "jawaban": "Yatora Yaguchi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-361.png",
+    "jawaban": "Tomoya Okazaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-362.png",
+    "jawaban": "Hancock Boa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-363.png",
+    "jawaban": "Ken Takakura"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-364.png",
+    "jawaban": "Mayoi Hachikuji"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-365.png",
+    "jawaban": "Himmel"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-366.png",
+    "jawaban": "Tenshi no Akuma"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-367.png",
+    "jawaban": "Meliodas"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-368.png",
+    "jawaban": "Sawako Kuronuma"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-369.png",
+    "jawaban": "Yuki Souma"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-370.jpg",
+    "jawaban": "Feitan Portor"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-371.png",
+    "jawaban": "Kyouko Kirigiri"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-372.png",
+    "jawaban": "William Moriarty"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-373.png",
+    "jawaban": "Hanamichi Sakuragi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-374.png",
+    "jawaban": "Hae-In Cha"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-375.png",
+    "jawaban": "Sora"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-376.png",
+    "jawaban": "Lucy Heartfilia"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-377.png",
+    "jawaban": "Ulquiorra Cifer"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-378.png",
+    "jawaban": "Eru Chitanda"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-379.png",
+    "jawaban": "Guido Mista"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-380.png",
+    "jawaban": "Sylphiette"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-381.png",
+    "jawaban": "Casca"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-382.jpg",
+    "jawaban": "Mashiro Shiina"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-383.png",
+    "jawaban": "Tsukasa Yuzaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-384.png",
+    "jawaban": "Tsuyu Asui"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-385.png",
+    "jawaban": "Suzune Horikita"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-386.png",
+    "jawaban": "Fubuki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-387.png",
+    "jawaban": "Erina Nakiri"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-388.png",
+    "jawaban": "Mary Saotome"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-389.png",
+    "jawaban": "Shiki Ryougi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-390.png",
+    "jawaban": "Himeno"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-391.png",
+    "jawaban": "Ginko"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-392.png",
+    "jawaban": "Mako Mankanshoku"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-393.png",
+    "jawaban": "Ougi Oshino"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-394.jpg",
+    "jawaban": "Keisuke Baji"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-395.jpg",
+    "jawaban": "Eiji Okumura"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-396.png",
+    "jawaban": "Ram"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-397.jpg",
+    "jawaban": "Grimmjow Jaegerjaquez"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-398.png",
+    "jawaban": "Azusa Nakano"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-399.jpg",
+    "jawaban": "Doflamingo Donquixote"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-400.png",
+    "jawaban": "Hirotaka Nifuji"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-401.jpg",
+    "jawaban": "Ryuunosuke Tanaka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-402.png",
+    "jawaban": "Marcille Donato"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-403.png",
+    "jawaban": "Akaza"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-404.png",
+    "jawaban": "Keigo Takami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-405.jpg",
+    "jawaban": "Yuuichi Katagiri"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-406.png",
+    "jawaban": "Kotarou Katsura"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-407.png",
+    "jawaban": "Isaac Foster"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-408.jpg",
+    "jawaban": "Winry Rockbell"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-409.png",
+    "jawaban": "Kyouka Jirou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-410.png",
+    "jawaban": "Riza Hawkeye"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-411.png",
+    "jawaban": "Bojji"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-412.jpg",
+    "jawaban": "Daiki Aomine"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-413.png",
+    "jawaban": "Izaya Orihara"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-414.png",
+    "jawaban": "Ikuyo Kita"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-415.png",
+    "jawaban": "Tsumugi Kotobuki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-416.png",
+    "jawaban": "Takina Inoue"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-417.jpg",
+    "jawaban": "Shinya Kougami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-418.png",
+    "jawaban": "Mirio Toogata"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-419.jpg",
+    "jawaban": "Newgate Edward"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-420.png",
+    "jawaban": "Nagito Komaeda"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-421.jpg",
+    "jawaban": "Kanade Tachibana"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-422.png",
+    "jawaban": "Nene Yashiro"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-423.png",
+    "jawaban": "Sinbad"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-424.jpg",
+    "jawaban": "Joe Yabuki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-425.jpg",
+    "jawaban": "Naoka Ueno"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-426.png",
+    "jawaban": "Haruhi Suzumiya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-427.png",
+    "jawaban": "Franky"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-428.png",
+    "jawaban": "Rui Tachibana"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-429.png",
+    "jawaban": "Escanor"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-430.png",
+    "jawaban": "Yuusuke Urameshi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-431.png",
+    "jawaban": "Trunks"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-432.png",
+    "jawaban": "Tamaki Amajiki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-433.jpg",
+    "jawaban": "Suruga Kanbaru"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-434.png",
+    "jawaban": "Chisa Kotegawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-435.jpg",
+    "jawaban": "Fushi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-436.jpg",
+    "jawaban": "Ruby Hoshino"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-437.png",
+    "jawaban": "Soul Eater Evans"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-438.png",
+    "jawaban": "Tetsuya Kuroko"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-439.png",
+    "jawaban": "Decim"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-440.png",
+    "jawaban": "Victor Nikiforov"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-441.jpg",
+    "jawaban": "Ippo Makunouchi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-442.png",
+    "jawaban": "Ritsuka Uenoyama"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-443.png",
+    "jawaban": "Crona"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-444.png",
+    "jawaban": "Gohan Son"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-445.jpg",
+    "jawaban": "Orihime Inoue"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-446.jpg",
+    "jawaban": "Yuri Nakamura"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-447.png",
+    "jawaban": "Maki Oze"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-448.png",
+    "jawaban": "Shinichi Izumi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-449.png",
+    "jawaban": "Krista Lenz"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-450.png",
+    "jawaban": "Ryou Asuka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-451.png",
+    "jawaban": "Ritsu Tainaka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-452.png",
+    "jawaban": "Milim Nava"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-453.png",
+    "jawaban": "Thorkell"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-454.png",
+    "jawaban": "Ciel Phantomhive"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-455.jpg",
+    "jawaban": "Kallen Stadtfeld"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-456.png",
+    "jawaban": "Chitoge Kirisaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-457.jpg",
+    "jawaban": "Miku Hatsune"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-458.png",
+    "jawaban": "Fumikage Tokoyami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-459.jpg",
+    "jawaban": "Alisa Kujou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-460.png",
+    "jawaban": "Xiaoshi Cheng"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-461.jpg",
+    "jawaban": "Kou Mabuchi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-462.jpg",
+    "jawaban": "Toushirou Hitsugaya"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-463.png",
+    "jawaban": "Ai Ooto"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-464.png",
+    "jawaban": "Noé Archiviste"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-465.png",
+    "jawaban": "Shizuo Heiwajima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-466.png",
+    "jawaban": "Miyako Shikimori"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-467.png",
+    "jawaban": "Gray Fullbuster"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-468.png",
+    "jawaban": "Sumi Sakurasawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-469.jpg",
+    "jawaban": "Ling Yao"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-470.jpg",
+    "jawaban": "Motoko Kusanagi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-471.png",
+    "jawaban": "Tamaki Kotatsu"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-472.png",
+    "jawaban": "Nagisa Furukawa"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-473.png",
+    "jawaban": "Toushirou Hijikata"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-474.png",
+    "jawaban": "Hatsuharu Souma"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-475.png",
+    "jawaban": "Momo Yaoyorozu"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-476.jpg",
+    "jawaban": "Piccolo"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-477.jpg",
+    "jawaban": "Sakura Yamauchi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-478.png",
+    "jawaban": "Rin Matsuoka"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-479.png",
+    "jawaban": "Qifrey"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-480.png",
+    "jawaban": "Yotsugi Ononoki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-481.jpg",
+    "jawaban": "Bell Cranel"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-482.png",
+    "jawaban": "Ayumu Kasuga"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-483.png",
+    "jawaban": "Satsuki Kiryuuin"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-484.png",
+    "jawaban": "Atsushi Nakajima"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-485.png",
+    "jawaban": "Youko Littner"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-486.png",
+    "jawaban": "Daisuke Kanbe"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-487.png",
+    "jawaban": "Mei Misaki"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-488.jpg",
+    "jawaban": "Chiaki Nanami"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-489.jpg",
+    "jawaban": "Yuuri Plisetsky"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-490.png",
+    "jawaban": "Zeke"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-491.png",
+    "jawaban": "Yuno"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-492.png",
+    "jawaban": "Megumi Katou"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-493.png",
+    "jawaban": "Yuu Koito"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-494.jpg",
+    "jawaban": "Iori Kitahara"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-495.jpg",
+    "jawaban": "Mash Burnedead"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-496.png",
+    "jawaban": "Konata Izumi"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-497.png",
+    "jawaban": "Vivy"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-498.png",
+    "jawaban": "Kirei Kotomine"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-499.png",
+    "jawaban": "Iskandar"
+  },
+  {
+    "img": "https://raw.githubusercontent.com/Shinee159/api/main/api/game/icons/anime/char-500.png",
+    "jawaban": "Guang Lu"
+  }
 ]

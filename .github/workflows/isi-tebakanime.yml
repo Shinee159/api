@@ -18,9 +18,9 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Ambil 500 karakter anime populer dari Jikan & simpan gambar
+      - name: Ambil 500 karakter anime populer dari AniList & simpan gambar
         run: |
-          node -e '
+          node << 'EOF'
           const fs = require("fs");
           const path = require("path");
 
@@ -32,11 +32,38 @@ jobs:
 
           const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-          const cleanName = (raw) => {
-            if (!raw.includes(",")) return raw.trim();
-            const [last, first] = raw.split(",").map((s) => s.trim());
-            return first ? `${first} ${last}` : last;
-          };
+          async function fetchWithRetry(url, options = {}, retries = 3) {
+            for (let attempt = 1; attempt <= retries; attempt++) {
+              try {
+                const res = await fetch(url, {
+                  ...options,
+                  signal: AbortSignal.timeout(15000),
+                });
+                if (res.status === 429) {
+                  const wait = Number(res.headers.get("retry-after") || 5) * 1000;
+                  console.warn(`Rate limit, tunggu ${wait}ms...`);
+                  await sleep(wait);
+                  continue;
+                }
+                return res;
+              } catch (err) {
+                if (attempt === retries) throw err;
+                await sleep(1500 * attempt);
+              }
+            }
+          }
+
+          const query = `
+            query ($page: Int, $perPage: Int) {
+              Page(page: $page, perPage: $perPage) {
+                pageInfo { hasNextPage }
+                characters(sort: FAVOURITES_DESC) {
+                  name { full }
+                  image { large }
+                }
+              }
+            }
+          `;
 
           (async () => {
             fs.mkdirSync(outDir, { recursive: true });
@@ -46,57 +73,99 @@ jobs:
               existing = JSON.parse(fs.readFileSync(jsonPath, "utf8"));
             }
 
-            const seenNames = new Set(existing.map((x) => x.jawaban.toLowerCase().trim()));
-            const hasil = [...existing];
+            const seenNames = new Set();
+            const hasil = [];
 
-            // 1. Mirror dulu gambar bawaan yang sudah ada (jika belum raw.githubusercontent.com)
-            for (let i = 0; i < hasil.length; i++) {
-              const item = hasil[i];
-              if (item.img.includes("raw.githubusercontent.com")) continue;
-              const slug = `orig-${i + 1}`;
-              const filePath = path.join(outDir, `${slug}.jpg`);
+            // 1. Pertahankan & mirror karakter bawaan yang sudah ada
+            for (let i = 0; i < existing.length; i++) {
+              const item = existing[i];
+              const name = (item.jawaban || "").replace(/\s+/g, " ").trim();
+              if (!name || seenNames.has(name.toLowerCase())) continue;
+
+              if (item.img && item.img.includes("raw.githubusercontent.com")) {
+                seenNames.add(name.toLowerCase());
+                hasil.push({ img: item.img, jawaban: name });
+                continue;
+              }
+
+              const fileName = `orig-${i + 1}.jpg`;
+              const filePath = path.join(outDir, fileName);
               try {
-                const res = await fetch(item.img);
-                if (res.ok) {
+                const res = await fetchWithRetry(item.img, {
+                  headers: { "User-Agent": "Mozilla/5.0" },
+                });
+                const ct = res.headers.get("content-type") || "";
+                if (res.ok && ct.startsWith("image/")) {
                   const buf = Buffer.from(await res.arrayBuffer());
                   if (buf.length > 200) {
                     fs.writeFileSync(filePath, buf);
-                    item.img = `https://raw.githubusercontent.com/${repo}/${branch}/${outDir}/${slug}.jpg`;
+                    seenNames.add(name.toLowerCase());
+                    hasil.push({
+                      img: `https://raw.githubusercontent.com/${repo}/${branch}/${outDir}/${fileName}`,
+                      jawaban: name,
+                    });
                   }
                 }
-              } catch (_) {}
-              await sleep(200);
+              } catch (e) {
+                console.warn(`Lewati bawaan [${name}]:`, e.message);
+              }
+              await sleep(100);
             }
 
-            // 2. Ambil karakter terpopuler dari Jikan (25 per halaman)
-            for (let page = 1; page <= 40 && hasil.length < targetTotal; page++) {
-              const res = await fetch(`https://api.jikan.moe/v4/top/characters?page=${page}`);
-              if (!res.ok) {
-                console.warn(`Jikan page ${page} HTTP ${res.status}, tunggu sebentar...`);
-                await sleep(2000);
+            // 2. Ambil karakter terpopuler dari AniList (50 per halaman)
+            for (let page = 1; page <= 20 && hasil.length < targetTotal; page++) {
+              let data;
+              try {
+                const res = await fetchWithRetry("https://graphql.anilist.co", {
+                  method: "POST",
+                  headers: {
+                    "Content-Type": "application/json",
+                    "Accept": "application/json",
+                    "User-Agent": "Mozilla/5.0",
+                  },
+                  body: JSON.stringify({
+                    query,
+                    variables: { page, perPage: 50 },
+                  }),
+                });
+                if (!res.ok) {
+                  console.warn(`AniList page ${page} HTTP ${res.status}`);
+                  await sleep(3000);
+                  continue;
+                }
+                data = await res.json();
+              } catch (e) {
+                console.warn(`Gagal ambil AniList page ${page}:`, e.message);
+                await sleep(3000);
                 continue;
               }
-              const json = await res.json();
-              const list = json.data || [];
+
+              const list = data?.data?.Page?.characters || [];
               if (!list.length) break;
 
               for (const char of list) {
                 if (hasil.length >= targetTotal) break;
-                const name = cleanName(char.name || "");
-                const key = name.toLowerCase();
-                if (!name || seenNames.has(key)) continue;
 
-                const imgUrl = char.images?.jpg?.image_url;
-                if (!imgUrl) continue;
+                const name = (char.name?.full || "").replace(/\s+/g, " ").trim();
+                const key = name.toLowerCase();
+                const imgUrl = char.image?.large || "";
+
+                if (!name || seenNames.has(key) || !imgUrl || imgUrl.includes("default.jpg")) {
+                  continue;
+                }
 
                 const idx = hasil.length + 1;
-                const fileName = `char-${idx}.jpg`;
+                const ext = imgUrl.toLowerCase().endsWith(".png") ? "png" : "jpg";
+                const fileName = `char-${idx}.${ext}`;
                 const filePath = path.join(outDir, fileName);
 
                 try {
-                  const imgRes = await fetch(imgUrl);
+                  const imgRes = await fetchWithRetry(imgUrl, {
+                    headers: { "User-Agent": "Mozilla/5.0" },
+                  });
                   const ct = imgRes.headers.get("content-type") || "";
                   if (!imgRes.ok || !ct.startsWith("image/")) continue;
+
                   const buf = Buffer.from(await imgRes.arrayBuffer());
                   if (buf.length < 200) continue;
 
@@ -104,21 +173,24 @@ jobs:
                   seenNames.add(key);
                   hasil.push({
                     img: `https://raw.githubusercontent.com/${repo}/${branch}/${outDir}/${fileName}`,
-                    jawaban: name
+                    jawaban: name,
                   });
-                } catch (_) {}
+                } catch (e) {
+                  console.warn(`Gagal unduh [${name}]:`, e.message);
+                }
 
-                await sleep(120);
+                await sleep(60);
               }
 
               console.log(`Page ${page} selesai -> total: ${hasil.length}/${targetTotal}`);
-              await sleep(1200);
+              if (!data?.data?.Page?.pageInfo?.hasNextPage) break;
+              await sleep(1500);
             }
 
             fs.writeFileSync(jsonPath, JSON.stringify(hasil, null, 2));
-            console.log(`Selesai! Total entri: ${hasil.length}`);
+            console.log(`Selesai! Total tersimpan: ${hasil.length} karakter.`);
           })();
-          '
+          EOF
 
       - name: Commit hasil ke GitHub
         run: |

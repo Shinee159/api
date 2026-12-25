@@ -1,0 +1,105 @@
+name: Simpan Ikon ke Repo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Download ikon dan update file JSON
+        run: |
+          node -e '
+          const fs = require("fs");
+          const path = require("path");
+
+          const repo = process.env.GITHUB_REPOSITORY;
+          const branch = process.env.GITHUB_REF_NAME || "main";
+
+          const targets = [
+            { jsonPath: "api/game/tebakaplikasi.json", folder: "aplikasi" },
+            { jsonPath: "api/game/tebakgame.json", folder: "game" }
+          ];
+
+          const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+          (async () => {
+            for (const t of targets) {
+              if (!fs.existsSync(t.jsonPath)) {
+                console.log("Lewati, file belum ada:", t.jsonPath);
+                continue;
+              }
+
+              const outDir = path.join("api/game/icons", t.folder);
+              fs.mkdirSync(outDir, { recursive: true });
+
+              const items = JSON.parse(fs.readFileSync(t.jsonPath, "utf8"));
+              const hasil = [];
+              const usedSlugs = new Set();
+
+              for (let i = 0; i < items.length; i++) {
+                const item = items[i];
+
+                // Lewati jika sudah memakai raw.githubusercontent.com
+                if (item.img.includes("raw.githubusercontent.com")) {
+                  hasil.push(item);
+                  continue;
+                }
+
+                let slug = item.jawaban
+                  .toLowerCase()
+                  .replace(/[^a-z0-9]+/g, "-")
+                  .replace(/^-|-$/g, "") || `icon-${i + 1}`;
+
+                if (usedSlugs.has(slug)) slug = `${slug}-${i + 1}`;
+                usedSlugs.add(slug);
+
+                const fileName = `${slug}.png`;
+                const filePath = path.join(outDir, fileName);
+
+                try {
+                  const res = await fetch(item.img);
+                  const ct = res.headers.get("content-type") || "";
+                  if (!res.ok || !ct.startsWith("image/")) {
+                    console.warn(`Gagal [${item.jawaban}]: HTTP ${res.status}`);
+                    continue;
+                  }
+                  const buf = Buffer.from(await res.arrayBuffer());
+                  if (buf.length < 100) continue;
+
+                  fs.writeFileSync(filePath, buf);
+                  hasil.push({
+                    img: `https://raw.githubusercontent.com/${repo}/${branch}/api/game/icons/${t.folder}/${fileName}`,
+                    jawaban: item.jawaban
+                  });
+                  console.log(`Tersimpan [${t.folder}] ${item.jawaban}`);
+                } catch (err) {
+                  console.warn(`Error [${item.jawaban}]:`, err.message);
+                }
+
+                await sleep(150);
+              }
+
+              fs.writeFileSync(t.jsonPath, JSON.stringify(hasil, null, 2));
+            }
+          })();
+          '
+
+      - name: Commit dan push gambar ke GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api/game/
+          git diff --staged --quiet || git commit -m "Simpan ikon aplikasi dan game ke repo sendiri"
+          git push
